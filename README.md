@@ -4,9 +4,6 @@ The Button Sensor is a small battery-powered Zigbee remote with two big buttons,
 
 ![Figure 1 (Button Sensor Zigbee Device)](./Images/Device%20-%202.jpg)
 
-> [!NOTE]
-> The photo shows the previous revision of the case. In the current revision the two light pipes sit on the other side of the buttons, away from the USB-C end.
-
 ## Description
 
 The device is a single unit:
@@ -15,7 +12,7 @@ The device is a single unit:
 * Battery: A protected 3.7 V lithium polymer cell of 500 mAh on the base of the case, under the board. There is no power switch; the device sleeps between events and runs for about ten months on a charge at ten presses a day.
 * Case: A base and a cover, both 3D printed without supports, held together by four M2 screws. The red and green caps come through the cover, a small clear light pipe beside each cap carries its LED to the surface, and the USB-C connector sits in an opening at one end.
 
-Everything needed to build the device is in this repository: the [Gerber files](./Gerbers) for the circuit board, the [print files](./Parts) for the case, the [prebuilt firmware](./Binaries), the [Home Assistant and Zigbee2MQTT definitions](./Integrations), and the [assembly diagram and the board polarity guide](./Guides). The files are firmware version 1.0.2 and revision C of the circuit board. The design sources of the circuit board and the case and the source code of the firmware are not included.
+Everything needed to build the device is in this repository: the [Gerber files](./Gerbers) for the circuit board, the [print files](./Parts) for the case, the [prebuilt firmware](./Binaries), the [Home Assistant and Zigbee2MQTT definitions](./Integrations), and the [assembly diagram and the board polarity guide](./Guides). The files are firmware version 1.0.3 and revision C of the circuit board. The design sources of the circuit board and the case and the source code of the firmware are not included.
 
 ## Features
 

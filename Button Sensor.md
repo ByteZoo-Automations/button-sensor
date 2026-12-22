@@ -105,9 +105,6 @@ Here are the device assembly instructions:
 
 ![Figure 2 (Device)](./Images/Device%20-%202.jpg)
 
-> [!NOTE]
-> The photos show the previous revision of the board and the cover (Rev B), on which the two LEDs and their light pipes sit between the XIAO and the buttons. On the current Rev C board the buttons sit next to the XIAO and the LEDs beyond them, toward the battery socket, as the assembly diagram and the Board Polarity guide show.
-
 ## Device Software
 
 * Flash Device Software: Flash the prebuilt firmware in the [Binaries](./Binaries) folder to the `XIAO ESP32-C6` with `esptool` (`pip install esptool`). Connect the XIAO to the computer with the `USB-C cable` and run the following command from inside the folder (on Windows the port is a `COM` port):
